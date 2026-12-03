@@ -1,4 +1,3 @@
-<img src="./banner-topo.png" width="100%" alt="Banner principal" />
 # Olá! Eu sou Maria Eduarda 👋
 
 🎓 Estudante de Análise e Desenvolvimento de Sistemas  
