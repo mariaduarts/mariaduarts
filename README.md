@@ -43,6 +43,11 @@ Este GitHub reúne os meus projetos, estudos e a minha evolução na área de te
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
 ![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white)
 
+### 📊 Minhas Contribuições
+
+<div align="center">
+  <img src="https://ghchart.rshah.org/ec4899/mariaduarts" alt="Gráfico de contribuições de Maria Eduarda" />
+</div>
 ---
 
 ### Projeto em destaque
